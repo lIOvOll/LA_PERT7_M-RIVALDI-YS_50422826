@@ -1,1 +1,7 @@
-# LA_PERT7_M-RIVALDI-YS_50422826
+# project m3 - m6
+
+Repository ini berisi kumpulan “file activity” untuk seluruh pertemuan pada mata kuliah/kelas yang bersangkutan. File di dalam repo ini merupakan dokumentasi tugas/latihan setiap pertemuan.
+
+
+   
+
